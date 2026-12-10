@@ -1,0 +1,6 @@
+{
+  "name": "FindMate AI – Smart Lost & Found Platform",
+  "description": "AI-powered Lost & Found platform featuring Gemini vision analysis, multi-signal smart matching, private ownership verification, and an agentic recovery workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
